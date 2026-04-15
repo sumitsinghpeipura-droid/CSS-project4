@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* Navbar */
+header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Hero Section */
+.hero {
+    height: 300px;
+    background: url("bg.jpg") no-repeat center/cover;
+    color: rgb(143, 97, 37);
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Cars Section */
+.cars {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    background: #eee;
+}
+
+.card {
+    background: white;
+    width: 200px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 0 5px gray;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.card button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
